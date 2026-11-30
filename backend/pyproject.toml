@@ -1,0 +1,31 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "API del Sistema Web de Control Operativo y Financiero de Fletes (INF219)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bcrypt>=5.0.0",
+    "fastapi>=0.165.0",
+    "openpyxl>=3.1.5",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
+    "pyjwt>=2.15.1",
+    "python-dotenv>=1.2.4",
+    "reportlab>=5.1.2",
+    "sqlalchemy>=2.1.9",
+    "uvicorn>=0.55.0",
+]
+
+# El código vive en app/ y se ejecuta con uvicorn; no se empaqueta.
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

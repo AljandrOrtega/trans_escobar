@@ -1,0 +1,38 @@
+# ---- Secretos: nunca subir credenciales (Supabase, SECRET_KEY, contraseñas) ----
+.env
+.env.*
+!.env.example
+
+# ---- Python (backend) ----
+__pycache__/
+*.py[oc]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+
+# ---- Node (frontend) ----
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# ---- Archivos generados al usar la app (exportaciones descargadas, registros) ----
+*.log
+planilla_*.pdf
+planilla_*.xlsx
+liquidacion_*.pdf
+
+# ---- Editor y sistema ----
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Claude Code: configuración local de cada persona ----
+.claude/settings.local.json
